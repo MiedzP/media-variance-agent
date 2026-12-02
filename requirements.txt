@@ -1,0 +1,6 @@
+pandas>=2.0
+numpy>=1.26
+openpyxl>=3.1
+pytest>=8.0
+# only needed for `--llm anthropic`:
+# anthropic>=0.40
